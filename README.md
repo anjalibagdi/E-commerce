@@ -1,8 +1,8 @@
-# ⚡ ShopVault — MERN E-Commerce Product Listing System
+# MERN E-Commerce Product Listing System
 
 A full-stack e-commerce product listing system built with the MERN stack, Redux Toolkit, JWT authentication, and server-side filtering.
 
-## 📸 Features
+##  Features
 
 - ✅ JWT-based authentication with role-based access (admin/user)
 - ✅ Full product CRUD for admins
@@ -17,7 +17,7 @@ A full-stack e-commerce product listing system built with the MERN stack, Redux 
 
 ---
 
-## 🏗 Folder Structure
+##  Folder Structure
 
 ```
 ecommerce/
@@ -40,7 +40,7 @@ ecommerce/
 
 ---
 `
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Node.js v18+
@@ -158,7 +158,7 @@ CLIENT_URL=http://localhost:3000
 
 ---
 
-## 🧪 Tech Stack
+##  Tech Stack
 
 | Layer     | Technology           |
 |-----------|---------------------|
